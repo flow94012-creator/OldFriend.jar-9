@@ -1,0 +1,20 @@
+{
+ "item.oldfriend.old_photo": "Старая фотография",
+ "block.oldfriend.white_portal": "Белый портал",
+ "entity.oldfriend.friend": "Старый друг",
+ "item.oldfriend.memory_fragment": "Обрывок воспоминания",
+ "itemGroup.oldfriend": "Старый друг",
+ "item.oldfriend.friend_spawn_egg": "Яйцо призыва Старого друга",
+ "item.oldfriend.disc_chase": "Музыкальная пластинка",
+ "item.oldfriend.disc_chase.desc": "Старый друг - Погоня",
+ "item.oldfriend.disc_corridor": "Музыкальная пластинка",
+ "item.oldfriend.disc_corridor.desc": "Старый друг - Коридор",
+ "item.oldfriend.disc_lobby": "Музыкальная пластинка",
+ "item.oldfriend.disc_lobby.desc": "Старый друг - Лобби",
+ "item.oldfriend.disc_final": "Музыкальная пластинка",
+ "item.oldfriend.disc_final.desc": "Старый друг - Старый спавн",
+ "item.oldfriend.disc_hug": "Музыкальная пластинка",
+ "item.oldfriend.disc_hug.desc": "Старый друг - Прощай, старый друг",
+ "item.oldfriend.disc_violin": "Музыкальная пластинка",
+ "item.oldfriend.disc_violin.desc": "Старый друг - Он нашёл тебя"
+}

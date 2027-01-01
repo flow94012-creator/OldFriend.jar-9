@@ -1,0 +1,20 @@
+{
+ "item.oldfriend.old_photo": "Old Photo",
+ "block.oldfriend.white_portal": "White Portal",
+ "entity.oldfriend.friend": "Old Friend",
+ "item.oldfriend.memory_fragment": "Memory Fragment",
+ "itemGroup.oldfriend": "Old Friend",
+ "item.oldfriend.friend_spawn_egg": "Old Friend Spawn Egg",
+ "item.oldfriend.disc_chase": "Music Disc",
+ "item.oldfriend.disc_chase.desc": "Old Friend - The Chase",
+ "item.oldfriend.disc_corridor": "Music Disc",
+ "item.oldfriend.disc_corridor.desc": "Old Friend - The Corridor",
+ "item.oldfriend.disc_lobby": "Music Disc",
+ "item.oldfriend.disc_lobby.desc": "Old Friend - The Lobby",
+ "item.oldfriend.disc_final": "Music Disc",
+ "item.oldfriend.disc_final.desc": "Old Friend - The Old Spawn",
+ "item.oldfriend.disc_hug": "Music Disc",
+ "item.oldfriend.disc_hug.desc": "Old Friend - Goodbye, Old Friend",
+ "item.oldfriend.disc_violin": "Music Disc",
+ "item.oldfriend.disc_violin.desc": "Old Friend - He Found You"
+}

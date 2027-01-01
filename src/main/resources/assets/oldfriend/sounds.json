@@ -1,0 +1,127 @@
+{
+ "glitch": {
+  "sounds": [
+   "oldfriend:glitch"
+  ]
+ },
+ "static": {
+  "sounds": [
+   "oldfriend:static"
+  ]
+ },
+ "friend_appear": {
+  "sounds": [
+   "oldfriend:friend_appear"
+  ]
+ },
+ "friend_vanish": {
+  "sounds": [
+   "oldfriend:friend_vanish"
+  ]
+ },
+ "scream": {
+  "sounds": [
+   "oldfriend:scream"
+  ]
+ },
+ "jumpscare": {
+  "sounds": [
+   "oldfriend:jumpscare"
+  ]
+ },
+ "ambient_mine": {
+  "sounds": [
+   "oldfriend:ambient_mine"
+  ]
+ },
+ "music_chase": {
+  "sounds": [
+   "oldfriend:music_chase"
+  ]
+ },
+ "growl": {
+  "sounds": [
+   "oldfriend:growl"
+  ]
+ },
+ "portal_hum": {
+  "sounds": [
+   "oldfriend:portal_hum"
+  ]
+ },
+ "near_breath": {
+  "sounds": [
+   "oldfriend:near_breath"
+  ]
+ },
+ "near_whisper": {
+  "sounds": [
+   "oldfriend:near_whisper"
+  ]
+ },
+ "near_scrape": {
+  "sounds": [
+   "oldfriend:near_scrape"
+  ]
+ },
+ "near_click": {
+  "sounds": [
+   "oldfriend:near_click"
+  ]
+ },
+ "chime": {
+  "sounds": [
+   "oldfriend:chime"
+  ]
+ },
+ "music_corridor": {
+  "sounds": [
+   "oldfriend:music_corridor"
+  ]
+ },
+ "music_lobby": {
+  "sounds": [
+   "oldfriend:music_lobby"
+  ]
+ },
+ "music_final": {
+  "sounds": [
+   "oldfriend:music_final"
+  ]
+ },
+ "heartbeat": {
+  "sounds": [
+   "oldfriend:heartbeat"
+  ]
+ },
+ "stinger": {
+  "sounds": [
+   "oldfriend:stinger"
+  ]
+ },
+ "music_box": {
+  "sounds": [
+   "oldfriend:music_box"
+  ]
+ },
+ "knock": {
+  "sounds": [
+   "oldfriend:knock"
+  ]
+ },
+ "distant_scream": {
+  "sounds": [
+   "oldfriend:distant_scream"
+  ]
+ },
+ "music_hug": {
+  "sounds": [
+   "oldfriend:music_hug"
+  ]
+ },
+ "music_violin": {
+  "sounds": [
+   "oldfriend:music_violin"
+  ]
+ }
+}
